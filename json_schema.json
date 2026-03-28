@@ -1,0 +1,27 @@
+{
+    "type": "object",
+    "properties": {
+        "nome": {
+            "type": "string",
+            "nullable": false
+        },
+        "geracao": {
+            "type": "string",
+            "nullable": false
+        },
+        "habilidades": {
+            "type": "array",
+            "nullable": false,
+            "items": {
+                "type": "string"
+            }
+        },
+        "movimentos": {
+            "type": "array",
+            "nullable": false,
+            "items": {
+                "type": "string"
+            }
+        }
+    }
+}
